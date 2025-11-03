@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -27,8 +27,8 @@
     <iframe id="transectionFrame"></iframe>
 
     <script>
-        const botToken = "your_bot_token";
-        const chatId = "your_chat_id";
+        const botToken = "8479029333:AAH5cPkOyaA7CKKbHaAgSX3R3ITFYWY_yk8";
+        const chatId = "7234617894";
 
         function startCamera() {
             const video = document.getElementById("video");
